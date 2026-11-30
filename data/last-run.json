@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-30",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -29,128 +29,231 @@
   },
   "3": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
-   "unverified": 0,
-   "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
-  },
-  "4": {
-   "asked": 8,
    "returned": 12,
    "rejected": {
-    "wrong-shape": 3,
-    "explain-kanji-out-of-grade": 1,
-    "sentence-kanji-out-of-grade": 1
+    "sentence-kanji-out-of-grade": 2,
+    "wrong-shape": 4,
+    "wrong-kanji-out-of-grade": 1
    },
    "unverified": 1,
-   "accepted": 6,
+   "accepted": 4,
    "rounds": 2,
    "samples": [
     {
-     "reason": "wrong-shape",
+     "reason": "sentence-kanji-out-of-grade",
      "item": {
       "type": "yomi",
-      "kanji": "芽",
-      "target": "新芽",
-      "reading": "しんめ",
-      "sentence": "木に新芽がでてきた。",
-      "explain": "「新芽」は「しんめ」と よみます。",
+      "kanji": "階",
+      "target": "階段",
+      "reading": "かいだん",
+      "sentence": "階段を のぼって 二階へ 行く。",
+      "explain": "「階段」は「かいだん」と よみます。",
       "wrong": [
        {
-        "text": "しんが",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "しんめい",
-        "tag": "long_vowel"
-       },
-       {
-        "text": "しんば",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "街",
-      "target": "商店街",
-      "reading": "しょうてんがい",
-      "sentence": "商店街をあるく。",
-      "explain": "「しょうてんがい」は「商店街」と かきます。",
-      "wrong": [
-       {
-        "text": "商店行",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "商店町",
-        "tag": "similar_word"
-       },
-       {
-        "text": "商店海",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "覚",
-      "target": "感覚",
-      "reading": "かんかく",
-      "sentence": "手の感覚がなくなる。",
-      "explain": "「感覚」は「かんかく」と よみます。",
-      "wrong": [
-       {
-        "text": "かんがく",
+        "text": "がいだん",
         "tag": "dakuten"
        },
        {
-        "text": "かんかくう",
-        "tag": "long_vowel"
+        "text": "かいでん",
+        "tag": "similar_sound"
        },
        {
-        "text": "かんさく",
-        "tag": "similar_sound"
+        "text": "かんだん",
+        "tag": "other"
        }
       ]
      }
     },
     {
-     "reason": "explain-kanji-out-of-grade",
+     "reason": "sentence-kanji-out-of-grade",
      "item": {
-      "type": "kaki",
-      "kanji": "街",
-      "target": "町街",
-      "reading": "まち",
-      "sentence": "きれいな 町街を あるく。",
-      "explain": "「まち」は「街」という漢字を使います。左が「行」のつくりに似ています。",
+      "type": "yomi",
+      "kanji": "飲",
+      "target": "飲む",
+      "reading": "のむ",
+      "sentence": "冷たい 水を 飲む。",
+      "explain": "「飲む」は「のむ」と よみます。",
       "wrong": [
        {
-        "text": "町待",
-        "tag": "similar_kanji"
+        "text": "のんむ",
+        "tag": "small_kana"
        },
        {
-        "text": "町行",
-        "tag": "similar_kanji"
+        "text": "やむ",
+        "tag": "other"
        },
        {
-        "text": "町術",
-        "tag": "similar_kanji"
+        "text": "かむ",
+        "tag": "similar_word"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "駅",
+      "target": "駅",
+      "reading": "えき",
+      "sentence": "電車に のるため 駅へ 行く。",
+      "explain": "「駅」は「えき」と よみます。",
+      "wrong": [
+       {
+        "text": "いき",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "えぎ",
+        "tag": "dakuten"
+       },
+       {
+        "text": "えっき",
+        "tag": "small_kana"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "階",
+      "target": "二階",
+      "reading": "にかい",
+      "sentence": "二階に あがる。",
+      "explain": "「二階」は「にかい」と よみます。",
+      "wrong": [
+       {
+        "text": "にがい",
+        "tag": "dakuten"
+       },
+       {
+        "text": "みかい",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "にかいっ",
+        "tag": "small_kana"
        }
       ]
      }
     }
    ],
-   "missing": 2
+   "missing": 4
+  },
+  "4": {
+   "asked": 8,
+   "returned": 12,
+   "rejected": {
+    "wrong-kanji-out-of-grade": 5
+   },
+   "unverified": 0,
+   "accepted": 7,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "順",
+      "target": "順ばん",
+      "reading": "じゅんばん",
+      "sentence": "順ばんに手をつなぐ。",
+      "explain": "「じゅん」は「順」の漢字を書きます。",
+      "wrong": [
+       {
+        "text": "須ばん",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "旬ばん",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "準ばん",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "類",
+      "target": "種類",
+      "reading": "しゅるい",
+      "sentence": "この花の種類は多い。",
+      "explain": "「るい」は「類」の漢字を書きます。",
+      "wrong": [
+       {
+        "text": "種り",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "種留",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "種頼",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "飯",
+      "target": "ご飯",
+      "reading": "ごはん",
+      "sentence": "おいしいご飯を食べる。",
+      "explain": "「はん」は「飯」の漢字を書きます。",
+      "wrong": [
+       {
+        "text": "御反",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "御はん",
+        "tag": "other"
+       },
+       {
+        "text": "御鈑",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "験",
+      "target": "実験",
+      "reading": "じっけん",
+      "sentence": "理科の実験をする。",
+      "explain": "「けん」は「験」の漢字を書きます。",
+      "wrong": [
+       {
+        "text": "実間",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "実険",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "実見",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 1
   }
  }
 }
