@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-05",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -19,71 +19,34 @@
   },
   "2": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 10,
+   "rejected": {
+    "wrong-shape": 2
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
-  },
-  "3": {
-   "asked": 8,
-   "returned": 12,
-   "rejected": {
-    "sentence-kanji-out-of-grade": 2,
-    "wrong-shape": 4,
-    "wrong-kanji-out-of-grade": 1
-   },
-   "unverified": 1,
-   "accepted": 4,
    "rounds": 2,
    "samples": [
     {
-     "reason": "sentence-kanji-out-of-grade",
+     "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "階",
-      "target": "階段",
-      "reading": "かいだん",
-      "sentence": "階段を のぼって 二階へ 行く。",
-      "explain": "「階段」は「かいだん」と よみます。",
+      "kanji": "園",
+      "target": "公園",
+      "reading": "こうえん",
+      "sentence": "公園で友だちとあそぶ。",
+      "explain": "「公園」は「こうえん」とよみます。",
       "wrong": [
        {
-        "text": "がいだん",
+        "text": "ごうえん",
         "tag": "dakuten"
        },
        {
-        "text": "かいでん",
+        "text": "こうえい",
         "tag": "similar_sound"
        },
        {
-        "text": "かんだん",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "sentence-kanji-out-of-grade",
-     "item": {
-      "type": "yomi",
-      "kanji": "飲",
-      "target": "飲む",
-      "reading": "のむ",
-      "sentence": "冷たい 水を 飲む。",
-      "explain": "「飲む」は「のむ」と よみます。",
-      "wrong": [
-       {
-        "text": "のんむ",
-        "tag": "small_kana"
-       },
-       {
-        "text": "やむ",
-        "tag": "other"
-       },
-       {
-        "text": "かむ",
+        "text": "こうえんち",
         "tag": "similar_word"
        }
       ]
@@ -93,23 +56,62 @@
      "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "駅",
-      "target": "駅",
-      "reading": "えき",
-      "sentence": "電車に のるため 駅へ 行く。",
-      "explain": "「駅」は「えき」と よみます。",
+      "kanji": "売",
+      "target": "売店",
+      "reading": "ばいてん",
+      "sentence": "学校の売店で本をかう。",
+      "explain": "「売店」は「ばいてん」とよみます。",
       "wrong": [
        {
-        "text": "いき",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "えぎ",
+        "text": "はいてん",
         "tag": "dakuten"
        },
        {
-        "text": "えっき",
-        "tag": "small_kana"
+        "text": "うりてん",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "ばいせん",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 0
+  },
+  "3": {
+   "asked": 8,
+   "returned": 10,
+   "rejected": {
+    "target-not-once": 1,
+    "wrong-shape": 1
+   },
+   "unverified": 0,
+   "accepted": 8,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "target-not-once",
+     "item": {
+      "type": "yomi",
+      "kanji": "拾",
+      "target": "拾う",
+      "reading": "ひろう",
+      "sentence": "道で さいふを 拾った。",
+      "explain": "「拾う」は「ひろう」と よみます。",
+      "wrong": [
+       {
+        "text": "しゅうう",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "ひろいう",
+        "tag": "long_vowel"
+       },
+       {
+        "text": "ひろふ",
+        "tag": "other"
        }
       ]
      }
@@ -117,143 +119,40 @@
     {
      "reason": "wrong-shape",
      "item": {
-      "type": "yomi",
-      "kanji": "階",
-      "target": "二階",
-      "reading": "にかい",
-      "sentence": "二階に あがる。",
-      "explain": "「二階」は「にかい」と よみます。",
+      "type": "kaki",
+      "kanji": "持",
+      "target": "持つ",
+      "reading": "もつ",
+      "sentence": "荷物を 手で 持つ。",
+      "explain": "「もつ」は「持つ」と かきます。",
       "wrong": [
        {
-        "text": "にがい",
-        "tag": "dakuten"
+        "text": "待つ",
+        "tag": "similar_kanji"
        },
        {
-        "text": "みかい",
-        "tag": "similar_sound"
+        "text": "指つ",
+        "tag": "similar_kanji"
        },
        {
-        "text": "にかいっ",
-        "tag": "small_kana"
+        "text": "打つ",
+        "tag": "similar_word"
        }
       ]
      }
     }
    ],
-   "missing": 4
+   "missing": 0
   },
   "4": {
    "asked": 8,
-   "returned": 12,
-   "rejected": {
-    "wrong-kanji-out-of-grade": 5
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
-   "accepted": 7,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "順",
-      "target": "順ばん",
-      "reading": "じゅんばん",
-      "sentence": "順ばんに手をつなぐ。",
-      "explain": "「じゅん」は「順」の漢字を書きます。",
-      "wrong": [
-       {
-        "text": "須ばん",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "旬ばん",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "準ばん",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "類",
-      "target": "種類",
-      "reading": "しゅるい",
-      "sentence": "この花の種類は多い。",
-      "explain": "「るい」は「類」の漢字を書きます。",
-      "wrong": [
-       {
-        "text": "種り",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "種留",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "種頼",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "飯",
-      "target": "ご飯",
-      "reading": "ごはん",
-      "sentence": "おいしいご飯を食べる。",
-      "explain": "「はん」は「飯」の漢字を書きます。",
-      "wrong": [
-       {
-        "text": "御反",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "御はん",
-        "tag": "other"
-       },
-       {
-        "text": "御鈑",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "験",
-      "target": "実験",
-      "reading": "じっけん",
-      "sentence": "理科の実験をする。",
-      "explain": "「けん」は「験」の漢字を書きます。",
-      "wrong": [
-       {
-        "text": "実間",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "実険",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "実見",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 1
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
+   "missing": 0
   }
  }
 }
