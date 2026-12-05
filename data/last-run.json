@@ -19,6 +19,16 @@
   },
   "2": {
    "asked": 8,
+   "returned": 8,
+   "rejected": {},
+   "unverified": 0,
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
+   "missing": 0
+  },
+  "3": {
+   "asked": 8,
    "returned": 10,
    "rejected": {
     "wrong-shape": 2
@@ -31,86 +41,22 @@
      "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "園",
-      "target": "公園",
-      "reading": "こうえん",
-      "sentence": "公園で友だちとあそぶ。",
-      "explain": "「公園」は「こうえん」とよみます。",
+      "kanji": "打",
+      "target": "打つ",
+      "reading": "うつ",
+      "sentence": "ボールを 打つ 練習をする。",
+      "explain": "「打つ」は「うつ」と よみます。",
       "wrong": [
        {
-        "text": "ごうえん",
-        "tag": "dakuten"
-       },
-       {
-        "text": "こうえい",
+        "text": "かつ",
         "tag": "similar_sound"
        },
        {
-        "text": "こうえんち",
+        "text": "ぶつ",
         "tag": "similar_word"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "売",
-      "target": "売店",
-      "reading": "ばいてん",
-      "sentence": "学校の売店で本をかう。",
-      "explain": "「売店」は「ばいてん」とよみます。",
-      "wrong": [
-       {
-        "text": "はいてん",
-        "tag": "dakuten"
        },
        {
-        "text": "うりてん",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "ばいせん",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 0
-  },
-  "3": {
-   "asked": 8,
-   "returned": 10,
-   "rejected": {
-    "target-not-once": 1,
-    "wrong-shape": 1
-   },
-   "unverified": 0,
-   "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "target-not-once",
-     "item": {
-      "type": "yomi",
-      "kanji": "拾",
-      "target": "拾う",
-      "reading": "ひろう",
-      "sentence": "道で さいふを 拾った。",
-      "explain": "「拾う」は「ひろう」と よみます。",
-      "wrong": [
-       {
-        "text": "しゅうう",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "ひろいう",
-        "tag": "long_vowel"
-       },
-       {
-        "text": "ひろふ",
+        "text": "うつす",
         "tag": "other"
        }
       ]
@@ -119,24 +65,24 @@
     {
      "reason": "wrong-shape",
      "item": {
-      "type": "kaki",
-      "kanji": "持",
-      "target": "持つ",
-      "reading": "もつ",
-      "sentence": "荷物を 手で 持つ。",
-      "explain": "「もつ」は「持つ」と かきます。",
+      "type": "yomi",
+      "kanji": "拾",
+      "target": "拾う",
+      "reading": "ひろう",
+      "sentence": "落としものを 拾う。",
+      "explain": "「拾う」は「ひろう」と よみます。",
       "wrong": [
        {
-        "text": "待つ",
-        "tag": "similar_kanji"
+        "text": "すろう",
+        "tag": "similar_sound"
        },
        {
-        "text": "指つ",
-        "tag": "similar_kanji"
+        "text": "じゅうう",
+        "tag": "onkun_mix"
        },
        {
-        "text": "打つ",
-        "tag": "similar_word"
+        "text": "ひろうす",
+        "tag": "other"
        }
       ]
      }
@@ -146,13 +92,67 @@
   },
   "4": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 9,
+   "rejected": {
+    "sentence-kanji-out-of-grade": 1,
+    "wrong-shape": 1
+   },
    "unverified": 0,
-   "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
+   "accepted": 7,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "sentence-kanji-out-of-grade",
+     "item": {
+      "type": "yomi",
+      "kanji": "径",
+      "target": "半径",
+      "reading": "はんけい",
+      "sentence": "円の 半径を 定規で はかる。",
+      "explain": "円の 中心から まわりまでの 長さです。",
+      "wrong": [
+       {
+        "text": "はんき",
+        "tag": "long_vowel"
+       },
+       {
+        "text": "はんげい",
+        "tag": "dakuten"
+       },
+       {
+        "text": "はんけ",
+        "tag": "other"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "径",
+      "target": "半径",
+      "reading": "はんけい",
+      "sentence": "円の半径をじょうぎではかる。",
+      "explain": "「半径」は「はんけい」とよみます。",
+      "wrong": [
+       {
+        "text": "はんみち",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "はんきょう",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "はんけ",
+        "tag": "long_vowel"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 1
   }
  }
 }
