@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -20,129 +20,22 @@
   "2": {
    "asked": 8,
    "returned": 9,
-   "rejected": {
-    "sentence-kanji-out-of-grade": 1
-   },
-   "unverified": 0,
+   "rejected": {},
+   "unverified": 1,
    "accepted": 8,
    "rounds": 2,
-   "samples": [
-    {
-     "reason": "sentence-kanji-out-of-grade",
-     "item": {
-      "type": "yomi",
-      "kanji": "市",
-      "target": "市場",
-      "reading": "いちば",
-      "sentence": "朝早く市場へ買い物に行く。",
-      "explain": "「いちば」と読みます。多くの店があつまる場です。",
-      "wrong": [
-       {
-        "text": "いちぱ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "しじょう",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "いちばあ",
-        "tag": "long_vowel"
-       }
-      ]
-     }
-    }
-   ],
+   "samples": [],
    "missing": 0
   },
   "3": {
    "asked": 8,
-   "returned": 10,
-   "rejected": {
-    "wrong-shape": 2,
-    "sentence-kanji-out-of-grade": 1
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
-   "accepted": 7,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "有",
-      "target": "有名",
-      "reading": "ゆうめい",
-      "sentence": "あの人は有名です。",
-      "explain": "「有名」は「ゆうめい」とよみます。",
-      "wrong": [
-       {
-        "text": "ゆめい",
-        "tag": "long_vowel"
-       },
-       {
-        "text": "ゆうみょう",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "うめい",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "植",
-      "target": "植物",
-      "reading": "しょくぶつ",
-      "sentence": "庭の植物をそだてる。",
-      "explain": "「植物」は「しょくぶつ」とよみます。",
-      "wrong": [
-       {
-        "text": "しょくふつ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "そくぶつ",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "しょくぶつう",
-        "tag": "long_vowel"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "sentence-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "植",
-      "target": "植物",
-      "reading": "しょくぶつ",
-      "sentence": "庭で 好きな 植物を そだてる。",
-      "explain": "「しょくぶつ」は「植物」と かきます。",
-      "wrong": [
-       {
-        "text": "食物",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "直物",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "色物",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 1
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
+   "missing": 0
   },
   "4": {
    "asked": 8,
@@ -150,37 +43,37 @@
    "rejected": {
     "wrong-shape": 1
    },
-   "unverified": 1,
-   "accepted": 7,
+   "unverified": 0,
+   "accepted": 8,
    "rounds": 2,
    "samples": [
     {
      "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "昨",
-      "target": "昨年",
-      "reading": "さくねん",
-      "sentence": "昨年、海へ いきました。",
-      "explain": "「昨年」は「さくねん」と よみます。",
+      "kanji": "案",
+      "target": "案内",
+      "reading": "あんない",
+      "sentence": "校内を案内する。",
+      "explain": "「案内」は「あんない」と読みます。",
       "wrong": [
        {
-        "text": "さくれん",
+        "text": "かんない",
         "tag": "similar_sound"
        },
        {
-        "text": "さぐねん",
-        "tag": "dakuten"
+        "text": "あんねい",
+        "tag": "other"
        },
        {
-        "text": "さくんねん",
+        "text": "あない",
         "tag": "small_kana"
        }
       ]
      }
     }
    ],
-   "missing": 1
+   "missing": 0
   }
  }
 }
