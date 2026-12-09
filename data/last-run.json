@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "part": 1,
+ "date": "2026-12-10",
+ "part": 0,
  "models": [
   "gemini-3.8-flash",
   "gemini-3.7-flash",
@@ -19,242 +19,32 @@
   },
   "2": {
    "asked": 8,
-   "returned": 9,
-   "rejected": {
-    "wrong-shape": 1
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "点",
-      "target": "点",
-      "reading": "てん",
-      "sentence": "テストで 百点を とった。",
-      "explain": "「点」は「てん」と よみます。",
-      "wrong": [
-       {
-        "text": "でん",
-        "tag": "dakuten"
-       },
-       {
-        "text": "てんん",
-        "tag": "other"
-       },
-       {
-        "text": "てい",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   },
   "3": {
    "asked": 8,
-   "returned": 11,
-   "rejected": {
-    "wrong-shape": 2,
-    "sentence-kanji-out-of-grade": 1
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "県",
-      "target": "県内",
-      "reading": "けんない",
-      "sentence": "県内の小学校へ行く。",
-      "explain": "「県」は「けん」とよみます。",
-      "wrong": [
-       {
-        "text": "けんうち",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "けんだい",
-        "tag": "similar_word"
-       },
-       {
-        "text": "けんなん",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "研",
-      "target": "研究",
-      "reading": "けんきゅう",
-      "sentence": "虫の研究をする。",
-      "explain": "「研究」は「けんきゅう」とよみます。",
-      "wrong": [
-       {
-        "text": "けんきゆう",
-        "tag": "small_kana"
-       },
-       {
-        "text": "けんこう",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "かんきゅう",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "sentence-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "礼",
-      "target": "お礼",
-      "reading": "おれい",
-      "sentence": "手紙でお礼を伝える。",
-      "explain": "「おれい」は「礼」の漢字をつかいます。",
-      "wrong": [
-       {
-        "text": "お札",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "お社",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "お才",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   },
   "4": {
    "asked": 8,
-   "returned": 12,
-   "rejected": {
-    "wrong-shape": 4
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "焼",
-      "target": "日焼け",
-      "reading": "ひやけ",
-      "sentence": "夏休みに日焼けをした。",
-      "explain": "「ひやけ」は「日焼け」と書きます。",
-      "wrong": [
-       {
-        "text": "日火け",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "日照け",
-        "tag": "similar_word"
-       },
-       {
-        "text": "日熱け",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "照",
-      "target": "照らす",
-      "reading": "てらす",
-      "sentence": "ライトで足もとを照らす。",
-      "explain": "「照らす」は「てらす」と読みます。",
-      "wrong": [
-       {
-        "text": "でらす",
-        "tag": "dakuten"
-       },
-       {
-        "text": "てらーす",
-        "tag": "long_vowel"
-       },
-       {
-        "text": "とらす",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "熱",
-      "target": "熱い",
-      "reading": "あつい",
-      "sentence": "熱いお茶を飲む。",
-      "explain": "温度が高いときは「熱い」と書きます。",
-      "wrong": [
-       {
-        "text": "暑い",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "温い",
-        "tag": "similar_word"
-       },
-       {
-        "text": "照い",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "牧",
-      "target": "牧草",
-      "reading": "ぼくそう",
-      "sentence": "牛が牧草を食べている。",
-      "explain": "「牧草」は「ぼくそう」と読みます。",
-      "wrong": [
-       {
-        "text": "ぼくぞう",
-        "tag": "dakuten"
-       },
-       {
-        "text": "ぼくしょう",
-        "tag": "small_kana"
-       },
-       {
-        "text": "もくそう",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   }
  }
