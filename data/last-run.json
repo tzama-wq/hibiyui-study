@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "part": 0,
+ "part": 1,
  "models": [
   "gemini-3.8-flash",
   "gemini-3.7-flash",
@@ -9,43 +9,231 @@
  "grades": {
   "1": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 9,
+   "rejected": {
+    "wrong-shape": 1
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "村",
+      "target": "村",
+      "reading": "むら",
+      "sentence": "ちいさな 村に すむ。",
+      "explain": "「村」は「むら」と よみます。",
+      "wrong": [
+       {
+        "text": "むり",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "まち",
+        "tag": "similar_word"
+       },
+       {
+        "text": "むらー",
+        "tag": "long_vowel"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   },
   "2": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 9,
+   "rejected": {
+    "sentence-kanji-out-of-grade": 1
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "sentence-kanji-out-of-grade",
+     "item": {
+      "type": "yomi",
+      "kanji": "西",
+      "target": "西",
+      "reading": "にし",
+      "sentence": "太陽が西にしずむ。",
+      "explain": "「西」は「にし」とよみます。",
+      "wrong": [
+       {
+        "text": "ひがし",
+        "tag": "similar_word"
+       },
+       {
+        "text": "みなみ",
+        "tag": "similar_word"
+       },
+       {
+        "text": "にじ",
+        "tag": "dakuten"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   },
   "3": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 9,
+   "rejected": {
+    "wrong-shape": 1
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "談",
+      "target": "相談",
+      "reading": "そうだん",
+      "sentence": "先生に 相談する。",
+      "explain": "相談は「そうだん」と よみます。",
+      "wrong": [
+       {
+        "text": "そうたん",
+        "tag": "dakuten"
+       },
+       {
+        "text": "しょうだん",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "そくだん",
+        "tag": "small_kana"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   },
   "4": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 11,
+   "rejected": {
+    "wrong-shape": 4,
+    "wrong-kanji-out-of-grade": 1
+   },
    "unverified": 0,
-   "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
+   "accepted": 6,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "芽",
+      "target": "新芽",
+      "reading": "しんめ",
+      "sentence": "春になり新芽が出た。",
+      "explain": "「新芽」は「しんめ」と読みます。",
+      "wrong": [
+       {
+        "text": "しんが",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "しんめい",
+        "tag": "long_vowel"
+       },
+       {
+        "text": "しんみ",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "英",
+      "target": "英語",
+      "reading": "えいご",
+      "sentence": "学校で英語を習う。",
+      "explain": "「えいご」は漢字で「英語」と書きます。",
+      "wrong": [
+       {
+        "text": "栄語",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "央語",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "映語",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "菜",
+      "target": "野菜",
+      "reading": "やさい",
+      "sentence": "毎日野菜をたべる。",
+      "explain": "「野菜」は「やさい」と読みます。",
+      "wrong": [
+       {
+        "text": "やさち",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "やざい",
+        "tag": "dakuten"
+       },
+       {
+        "text": "のさい",
+        "tag": "other"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "芽",
+      "target": "発芽",
+      "reading": "はつが",
+      "sentence": "たねから発芽した。",
+      "explain": "「発芽」は「はつが」とよみます。",
+      "wrong": [
+       {
+        "text": "はっが",
+        "tag": "small_kana"
+       },
+       {
+        "text": "はつめ",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "ほつが",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 2
   }
  }
 }
