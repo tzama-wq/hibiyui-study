@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "part": 1,
  "models": [
   "gemini-3.8-flash",
@@ -9,198 +9,96 @@
  "grades": {
   "1": {
    "asked": 8,
-   "returned": 11,
-   "rejected": {
-    "wrong-shape": 3
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "男",
-      "target": "男のひと",
-      "reading": "おとこのひと",
-      "sentence": "男のひとが あるいている。",
-      "explain": "「おとこ」は「男」と かきます。",
-      "wrong": [
-       {
-        "text": "田のひと",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "町のひと",
-        "tag": "similar_word"
-       },
-       {
-        "text": "音のひと",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "町",
-      "target": "町",
-      "reading": "まち",
-      "sentence": "おおきな 町を あるく。",
-      "explain": "「町」は「まち」と よみます。",
-      "wrong": [
-       {
-        "text": "ちょう",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "みち",
-        "tag": "similar_word"
-       },
-       {
-        "text": "まつ",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "空",
-      "target": "青空",
-      "reading": "あおぞら",
-      "sentence": "青空を とりが とぶ。",
-      "explain": "「あおぞら」の「ぞら」は「空」です。",
-      "wrong": [
-       {
-        "text": "青立",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "青玉",
-        "tag": "similar_word"
-       },
-       {
-        "text": "青天",
-        "tag": "similar_word"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   },
   "2": {
    "asked": 8,
-   "returned": 11,
+   "returned": 10,
    "rejected": {
-    "wrong-shape": 4
+    "explain-kanji-out-of-grade": 2,
+    "sentence-kanji-out-of-grade": 1
    },
    "unverified": 0,
    "accepted": 7,
    "rounds": 2,
    "samples": [
     {
-     "reason": "wrong-shape",
+     "reason": "explain-kanji-out-of-grade",
      "item": {
-      "type": "kaki",
-      "kanji": "道",
-      "target": "帰り道",
-      "reading": "かえりみち",
-      "sentence": "帰り道で 大きな 犬を 見たよ。",
-      "explain": "「みち」は「道」と かきます。",
+      "type": "yomi",
+      "kanji": "馬",
+      "target": "馬",
+      "reading": "うま",
+      "sentence": "白い馬が元気に走る。",
+      "explain": "動物の「うま」と読みます。音読みは「ば」です。",
       "wrong": [
        {
-        "text": "帰り通",
-        "tag": "similar_sound"
+        "text": "ば",
+        "tag": "onkun_mix"
        },
        {
-        "text": "帰り近",
+        "text": "ま",
+        "tag": "other"
+       },
+       {
+        "text": "ろば",
         "tag": "similar_word"
-       },
+       }
+      ]
+     }
+    },
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "麦",
+      "target": "麦",
+      "reading": "むぎ",
+      "sentence": "広い野原で麦をそだてる。",
+      "explain": "パンの もとに なる 作物を「麦」と書きます。",
+      "wrong": [
        {
-        "text": "帰り首",
+        "text": "青",
         "tag": "similar_kanji"
+       },
+       {
+        "text": "米",
+        "tag": "other"
+       },
+       {
+        "text": "生",
+        "tag": "other"
        }
       ]
      }
     },
     {
-     "reason": "wrong-shape",
+     "reason": "sentence-kanji-out-of-grade",
      "item": {
       "type": "kaki",
-      "kanji": "里",
-      "target": "里山",
-      "reading": "さとやま",
-      "sentence": "里山に かわいい むしが いた。",
-      "explain": "「さと」は「里」と かきます。",
+      "kanji": "麦",
+      "target": "麦茶",
+      "reading": "むぎちゃ",
+      "sentence": "つめたい麦茶を飲む。",
+      "explain": "「むぎ」は「麦」と書きます。",
       "wrong": [
        {
-        "text": "野山",
-        "tag": "similar_word"
-       },
-       {
-        "text": "理山",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "田山",
+        "text": "夏茶",
         "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "長",
-      "target": "長い",
-      "reading": "ながい",
-      "sentence": "長い なわとびを つかって あそぶ。",
-      "explain": "「ながい」は「長い」と かきます。",
-      "wrong": [
-       {
-        "text": "高い",
-        "tag": "similar_word"
        },
        {
-        "text": "広い",
-        "tag": "similar_word"
+        "text": "青茶",
+        "tag": "similar_kanji"
        },
        {
-        "text": "遠い",
-        "tag": "similar_word"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "里",
-      "target": "人里",
-      "reading": "ひとざと",
-      "sentence": "山のおくにある人里に行く。",
-      "explain": "「ひとざと」の「さと」は「里」と書きます。",
-      "wrong": [
-       {
-        "text": "人理",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "人村",
-        "tag": "similar_word"
-       },
-       {
-        "text": "人町",
-        "tag": "similar_word"
+        "text": "草茶",
+        "tag": "other"
        }
       ]
      }
@@ -210,128 +108,22 @@
   },
   "3": {
    "asked": 8,
-   "returned": 10,
-   "rejected": {
-    "wrong-shape": 2
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "送",
-      "target": "送る",
-      "reading": "おくる",
-      "sentence": "友だちに 手紙を 送る。",
-      "explain": "「手紙を おくる」の「おくる」は「送る」と 書きます。",
-      "wrong": [
-       {
-        "text": "追る",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "返る",
-        "tag": "similar_word"
-       },
-       {
-        "text": "通る",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "都",
-      "target": "首都",
-      "reading": "しゅと",
-      "sentence": "日本の 首都は 東京だ。",
-      "explain": "「日本の しゅと」の「しゅと」は「首都」と 書きます。",
-      "wrong": [
-       {
-        "text": "首部",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "首道",
-        "tag": "similar_word"
-       },
-       {
-        "text": "首京",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   },
   "4": {
    "asked": 8,
-   "returned": 10,
-   "rejected": {
-    "wrong-shape": 2
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "軍",
-      "target": "大軍",
-      "reading": "たいぐん",
-      "sentence": "むかしの大軍が集まる。",
-      "explain": "「軍」は「ぐん」と読みます。",
-      "wrong": [
-       {
-        "text": "たいくん",
-        "tag": "dakuten"
-       },
-       {
-        "text": "たいごん",
-        "tag": "other"
-       },
-       {
-        "text": "たいかん",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "辞",
-      "target": "辞書",
-      "reading": "じしょ",
-      "sentence": "辞書で言葉を調べる。",
-      "explain": "「辞」は「じ」と読みます。",
-      "wrong": [
-       {
-        "text": "ちしょ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "じそ",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "じしょう",
-        "tag": "long_vowel"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   }
  }
