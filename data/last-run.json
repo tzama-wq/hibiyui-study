@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-17",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -9,21 +9,21 @@
  "grades": {
   "1": {
    "asked": 8,
-   "returned": 9,
-   "rejected": {},
-   "unverified": 1,
-   "accepted": 8,
-   "rounds": 2,
-   "samples": [],
-   "missing": 0
-  },
-  "2": {
-   "asked": 8,
    "returned": 8,
    "rejected": {},
    "unverified": 0,
    "accepted": 8,
    "rounds": 1,
+   "samples": [],
+   "missing": 0
+  },
+  "2": {
+   "asked": 8,
+   "returned": 9,
+   "rejected": {},
+   "unverified": 1,
+   "accepted": 8,
+   "rounds": 2,
    "samples": [],
    "missing": 0
   },
