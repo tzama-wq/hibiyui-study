@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "part": 0,
+ "date": "2026-12-20",
+ "part": 1,
  "models": [
   "gemini-3.8-flash",
   "gemini-3.7-flash",
@@ -19,16 +19,6 @@
   },
   "2": {
    "asked": 8,
-   "returned": 9,
-   "rejected": {},
-   "unverified": 1,
-   "accepted": 8,
-   "rounds": 2,
-   "samples": [],
-   "missing": 0
-  },
-  "3": {
-   "asked": 8,
    "returned": 8,
    "rejected": {},
    "unverified": 0,
@@ -36,6 +26,44 @@
    "rounds": 1,
    "samples": [],
    "missing": 0
+  },
+  "3": {
+   "asked": 8,
+   "returned": 9,
+   "rejected": {
+    "target-not-once": 1
+   },
+   "unverified": 1,
+   "accepted": 7,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "target-not-once",
+     "item": {
+      "type": "yomi",
+      "kanji": "申",
+      "target": "申す",
+      "reading": "もうす",
+      "sentence": "なまえを申します。",
+      "explain": "「申す」は、「いう」といういみだよ。",
+      "wrong": [
+       {
+        "text": "こうす",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "もうず",
+        "tag": "dakuten"
+       },
+       {
+        "text": "もしゅ",
+        "tag": "small_kana"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 1
   },
   "4": {
    "asked": 8,
