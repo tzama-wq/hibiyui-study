@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "part": 1,
+ "date": "2026-12-25",
+ "part": 0,
  "models": [
   "gemini-3.8-flash",
   "gemini-3.7-flash",
@@ -29,50 +29,179 @@
   },
   "3": {
    "asked": 8,
-   "returned": 9,
+   "returned": 11,
    "rejected": {
-    "target-not-once": 1
+    "wrong-shape": 4,
+    "sentence-kanji-out-of-grade": 1
    },
-   "unverified": 1,
-   "accepted": 7,
+   "unverified": 0,
+   "accepted": 6,
    "rounds": 2,
    "samples": [
     {
-     "reason": "target-not-once",
+     "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "申",
-      "target": "申す",
-      "reading": "もうす",
-      "sentence": "なまえを申します。",
-      "explain": "「申す」は、「いう」といういみだよ。",
+      "kanji": "階",
+      "target": "二階",
+      "reading": "にかい",
+      "sentence": "二階にあがる。",
+      "explain": "「二階」は「にかい」とよみます。",
       "wrong": [
        {
-        "text": "こうす",
+        "text": "にかえ",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "じかい",
         "tag": "onkun_mix"
        },
        {
-        "text": "もうず",
+        "text": "ふたかい",
+        "tag": "onkun_mix"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "kaki",
+      "kanji": "館",
+      "target": "図書館",
+      "reading": "としょかん",
+      "sentence": "図書館で本を読む。",
+      "explain": "「としょかん」は「図書館」と書きます。",
+      "wrong": [
+       {
+        "text": "図書感",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "図書室",
+        "tag": "similar_word"
+       },
+       {
+        "text": "図書記",
+        "tag": "other"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "駅",
+      "target": "駅",
+      "reading": "えき",
+      "sentence": "駅まで走る。",
+      "explain": "「駅」は「えき」とよみます。",
+      "wrong": [
+       {
+        "text": "えぎ",
         "tag": "dakuten"
        },
        {
-        "text": "もしゅ",
-        "tag": "small_kana"
+        "text": "いき",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "えく",
+        "tag": "other"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "sentence-kanji-out-of-grade",
+     "item": {
+      "type": "yomi",
+      "kanji": "階",
+      "target": "階段",
+      "reading": "かいだん",
+      "sentence": "階段を たのしく のぼる。",
+      "explain": "「階段」は「かいだん」と よみます。",
+      "wrong": [
+       {
+        "text": "がいだん",
+        "tag": "dakuten"
+       },
+       {
+        "text": "かいたん",
+        "tag": "dakuten"
+       },
+       {
+        "text": "かいどん",
+        "tag": "similar_word"
        }
       ]
      }
     }
    ],
-   "missing": 1
+   "missing": 2
   },
   "4": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 10,
+   "rejected": {
+    "wrong-shape": 2
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "願",
+      "target": "願い",
+      "reading": "ねがい",
+      "sentence": "星に願いをこめる。",
+      "explain": "「願い」は「ねがい」とよみます。",
+      "wrong": [
+       {
+        "text": "がんい",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "ねかい",
+        "tag": "dakuten"
+       },
+       {
+        "text": "にかい",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "kaki",
+      "kanji": "飯",
+      "target": "ご飯",
+      "reading": "ごはん",
+      "sentence": "温かいご飯をたべる。",
+      "explain": "「ごはん」は「ご飯」とかきます。",
+      "wrong": [
+       {
+        "text": "ご坂",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "ご飲",
+        "tag": "similar_word"
+       },
+       {
+        "text": "ご板",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   }
  }
