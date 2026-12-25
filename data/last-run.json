@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -19,133 +19,97 @@
   },
   "2": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 11,
+   "rejected": {
+    "explain-kanji-out-of-grade": 3
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "工",
+      "target": "工作",
+      "reading": "こうさく",
+      "sentence": "紙で工作をする。",
+      "explain": "ものを作るときは「工」の字を使います。",
+      "wrong": [
+       {
+        "text": "広作",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "校作",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "土作",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "yomi",
+      "kanji": "市",
+      "target": "市場",
+      "reading": "いちば",
+      "sentence": "朝の市場へ買い出しに行く。",
+      "explain": "人が集まる「いちば」と読みます。",
+      "wrong": [
+       {
+        "text": "いちは",
+        "tag": "dakuten"
+       },
+       {
+        "text": "しじょう",
+        "tag": "onkun_mix"
+       },
+       {
+        "text": "いちっぱ",
+        "tag": "small_kana"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "引",
+      "target": "引き算",
+      "reading": "ひきざん",
+      "sentence": "算数の引き算をとく。",
+      "explain": "すう字をへらすときは「引」を使います。",
+      "wrong": [
+       {
+        "text": "弓き算",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "羽き算",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "行き算",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   },
   "3": {
    "asked": 8,
    "returned": 11,
    "rejected": {
-    "wrong-shape": 4,
-    "sentence-kanji-out-of-grade": 1
-   },
-   "unverified": 0,
-   "accepted": 6,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "階",
-      "target": "二階",
-      "reading": "にかい",
-      "sentence": "二階にあがる。",
-      "explain": "「二階」は「にかい」とよみます。",
-      "wrong": [
-       {
-        "text": "にかえ",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "じかい",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "ふたかい",
-        "tag": "onkun_mix"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "kaki",
-      "kanji": "館",
-      "target": "図書館",
-      "reading": "としょかん",
-      "sentence": "図書館で本を読む。",
-      "explain": "「としょかん」は「図書館」と書きます。",
-      "wrong": [
-       {
-        "text": "図書感",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "図書室",
-        "tag": "similar_word"
-       },
-       {
-        "text": "図書記",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "駅",
-      "target": "駅",
-      "reading": "えき",
-      "sentence": "駅まで走る。",
-      "explain": "「駅」は「えき」とよみます。",
-      "wrong": [
-       {
-        "text": "えぎ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "いき",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "えく",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "sentence-kanji-out-of-grade",
-     "item": {
-      "type": "yomi",
-      "kanji": "階",
-      "target": "階段",
-      "reading": "かいだん",
-      "sentence": "階段を たのしく のぼる。",
-      "explain": "「階段」は「かいだん」と よみます。",
-      "wrong": [
-       {
-        "text": "がいだん",
-        "tag": "dakuten"
-       },
-       {
-        "text": "かいたん",
-        "tag": "dakuten"
-       },
-       {
-        "text": "かいどん",
-        "tag": "similar_word"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 2
-  },
-  "4": {
-   "asked": 8,
-   "returned": 10,
-   "rejected": {
-    "wrong-shape": 2
+    "wrong-shape": 3
    },
    "unverified": 0,
    "accepted": 8,
@@ -155,23 +119,23 @@
      "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "願",
-      "target": "願い",
-      "reading": "ねがい",
-      "sentence": "星に願いをこめる。",
-      "explain": "「願い」は「ねがい」とよみます。",
+      "kanji": "他",
+      "target": "他人",
+      "reading": "たにん",
+      "sentence": "他人には 親切に しよう。",
+      "explain": "「他」は「た」と 読みます。",
       "wrong": [
        {
-        "text": "がんい",
+        "text": "ほかにん",
         "tag": "onkun_mix"
        },
        {
-        "text": "ねかい",
-        "tag": "dakuten"
+        "text": "たねん",
+        "tag": "similar_sound"
        },
        {
-        "text": "にかい",
-        "tag": "similar_sound"
+        "text": "だにん",
+        "tag": "dakuten"
        }
       ]
      }
@@ -179,29 +143,64 @@
     {
      "reason": "wrong-shape",
      "item": {
-      "type": "kaki",
-      "kanji": "飯",
-      "target": "ご飯",
-      "reading": "ごはん",
-      "sentence": "温かいご飯をたべる。",
-      "explain": "「ごはん」は「ご飯」とかきます。",
+      "type": "yomi",
+      "kanji": "住",
+      "target": "住所",
+      "reading": "じゅうしょ",
+      "sentence": "住所を 手帳に 書きとめる。",
+      "explain": "「住」は「じゅう」と 読みます。",
       "wrong": [
        {
-        "text": "ご坂",
-        "tag": "similar_kanji"
+        "text": "すうしょ",
+        "tag": "similar_sound"
        },
        {
-        "text": "ご飲",
-        "tag": "similar_word"
+        "text": "じゅしょ",
+        "tag": "small_kana"
        },
        {
-        "text": "ご板",
-        "tag": "similar_kanji"
+        "text": "じゅうそ",
+        "tag": "dakuten"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "全",
+      "target": "全部",
+      "reading": "ぜんぶ",
+      "sentence": "宿題を 全部 おえる。",
+      "explain": "「全」は「ぜん」と 読みます。",
+      "wrong": [
+       {
+        "text": "せんぶ",
+        "tag": "dakuten"
+       },
+       {
+        "text": "ぜんぷ",
+        "tag": "dakuten"
+       },
+       {
+        "text": "ぜんぼ",
+        "tag": "similar_sound"
        }
       ]
      }
     }
    ],
+   "missing": 0
+  },
+  "4": {
+   "asked": 8,
+   "returned": 8,
+   "rejected": {},
+   "unverified": 0,
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   }
  }
