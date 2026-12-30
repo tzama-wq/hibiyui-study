@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -19,84 +19,34 @@
   },
   "2": {
    "asked": 8,
-   "returned": 11,
+   "returned": 9,
    "rejected": {
-    "explain-kanji-out-of-grade": 3
+    "wrong-shape": 1
    },
    "unverified": 0,
    "accepted": 8,
    "rounds": 2,
    "samples": [
     {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "工",
-      "target": "工作",
-      "reading": "こうさく",
-      "sentence": "紙で工作をする。",
-      "explain": "ものを作るときは「工」の字を使います。",
-      "wrong": [
-       {
-        "text": "広作",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "校作",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "土作",
-        "tag": "similar_kanji"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "explain-kanji-out-of-grade",
+     "reason": "wrong-shape",
      "item": {
       "type": "yomi",
-      "kanji": "市",
-      "target": "市場",
-      "reading": "いちば",
-      "sentence": "朝の市場へ買い出しに行く。",
-      "explain": "人が集まる「いちば」と読みます。",
+      "kanji": "肉",
+      "target": "肉",
+      "reading": "にく",
+      "sentence": "きょうの夕方は肉をたべる。",
+      "explain": "「肉」は「にく」とよみます。",
       "wrong": [
        {
-        "text": "いちは",
+        "text": "にぐ",
         "tag": "dakuten"
        },
        {
-        "text": "しじょう",
+        "text": "しし",
         "tag": "onkun_mix"
        },
        {
-        "text": "いちっぱ",
-        "tag": "small_kana"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "引",
-      "target": "引き算",
-      "reading": "ひきざん",
-      "sentence": "算数の引き算をとく。",
-      "explain": "すう字をへらすときは「引」を使います。",
-      "wrong": [
-       {
-        "text": "弓き算",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "羽き算",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "行き算",
+        "text": "ねく",
         "tag": "similar_sound"
        }
       ]
@@ -107,94 +57,6 @@
   },
   "3": {
    "asked": 8,
-   "returned": 11,
-   "rejected": {
-    "wrong-shape": 3
-   },
-   "unverified": 0,
-   "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "他",
-      "target": "他人",
-      "reading": "たにん",
-      "sentence": "他人には 親切に しよう。",
-      "explain": "「他」は「た」と 読みます。",
-      "wrong": [
-       {
-        "text": "ほかにん",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "たねん",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "だにん",
-        "tag": "dakuten"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "住",
-      "target": "住所",
-      "reading": "じゅうしょ",
-      "sentence": "住所を 手帳に 書きとめる。",
-      "explain": "「住」は「じゅう」と 読みます。",
-      "wrong": [
-       {
-        "text": "すうしょ",
-        "tag": "similar_sound"
-       },
-       {
-        "text": "じゅしょ",
-        "tag": "small_kana"
-       },
-       {
-        "text": "じゅうそ",
-        "tag": "dakuten"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "全",
-      "target": "全部",
-      "reading": "ぜんぶ",
-      "sentence": "宿題を 全部 おえる。",
-      "explain": "「全」は「ぜん」と 読みます。",
-      "wrong": [
-       {
-        "text": "せんぶ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "ぜんぷ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "ぜんぼ",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 0
-  },
-  "4": {
-   "asked": 8,
    "returned": 8,
    "rejected": {},
    "unverified": 0,
@@ -202,6 +64,121 @@
    "rounds": 1,
    "samples": [],
    "missing": 0
+  },
+  "4": {
+   "asked": 8,
+   "returned": 11,
+   "rejected": {
+    "sentence-kanji-out-of-grade": 2,
+    "wrong-dup": 1,
+    "explain-kanji-out-of-grade": 1
+   },
+   "unverified": 1,
+   "accepted": 6,
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "sentence-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "府",
+      "target": "政府",
+      "reading": "せいふ",
+      "sentence": "日本の政府について学ぶ。",
+      "explain": "「ふ」の字は、役所などの大きな建物をあらわすときに使います。",
+      "wrong": [
+       {
+        "text": "生父",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "正府",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "青ふ",
+        "tag": "similar_sound"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-dup",
+     "item": {
+      "type": "kaki",
+      "kanji": "徒",
+      "target": "生徒",
+      "reading": "せいと",
+      "sentence": "学校の生徒が集まる。",
+      "explain": "学校で学ぶ人のことを「生徒」といいます。",
+      "wrong": [
+       {
+        "text": "生と",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "生徒",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "正徒",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "必",
+      "target": "必ず",
+      "reading": "かならず",
+      "sentence": "時間は必ずまもる。",
+      "explain": "絶対にするという意味で「必ず」と書きます。",
+      "wrong": [
+       {
+        "text": "必らず",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "金らず",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "分らず",
+        "tag": "similar_kanji"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "sentence-kanji-out-of-grade",
+     "item": {
+      "type": "yomi",
+      "kanji": "府",
+      "target": "政府",
+      "reading": "せいふ",
+      "sentence": "新しい政府がはじまる。",
+      "explain": "「政府」は「せいふ」と読みます。",
+      "wrong": [
+       {
+        "text": "せいぶ",
+        "tag": "dakuten"
+       },
+       {
+        "text": "しょうふ",
+        "tag": "similar_word"
+       },
+       {
+        "text": "せいほう",
+        "tag": "long_vowel"
+       }
+      ]
+     }
+    }
+   ],
+   "missing": 2
   }
  }
 }
