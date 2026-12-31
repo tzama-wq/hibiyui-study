@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -9,120 +9,35 @@
  "grades": {
   "1": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
-   "unverified": 0,
-   "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
-  },
-  "2": {
-   "asked": 8,
-   "returned": 9,
+   "returned": 12,
    "rejected": {
-    "wrong-shape": 1
+    "explain-kanji-out-of-grade": 4
    },
    "unverified": 0,
    "accepted": 8,
    "rounds": 2,
    "samples": [
     {
-     "reason": "wrong-shape",
-     "item": {
-      "type": "yomi",
-      "kanji": "肉",
-      "target": "肉",
-      "reading": "にく",
-      "sentence": "きょうの夕方は肉をたべる。",
-      "explain": "「肉」は「にく」とよみます。",
-      "wrong": [
-       {
-        "text": "にぐ",
-        "tag": "dakuten"
-       },
-       {
-        "text": "しし",
-        "tag": "onkun_mix"
-       },
-       {
-        "text": "ねく",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    }
-   ],
-   "missing": 0
-  },
-  "3": {
-   "asked": 8,
-   "returned": 8,
-   "rejected": {},
-   "unverified": 0,
-   "accepted": 8,
-   "rounds": 1,
-   "samples": [],
-   "missing": 0
-  },
-  "4": {
-   "asked": 8,
-   "returned": 11,
-   "rejected": {
-    "sentence-kanji-out-of-grade": 2,
-    "wrong-dup": 1,
-    "explain-kanji-out-of-grade": 1
-   },
-   "unverified": 1,
-   "accepted": 6,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "sentence-kanji-out-of-grade",
+     "reason": "explain-kanji-out-of-grade",
      "item": {
       "type": "kaki",
-      "kanji": "府",
-      "target": "政府",
-      "reading": "せいふ",
-      "sentence": "日本の政府について学ぶ。",
-      "explain": "「ふ」の字は、役所などの大きな建物をあらわすときに使います。",
+      "kanji": "竹",
+      "target": "竹",
+      "reading": "たけ",
+      "sentence": "山で 竹を みつける。",
+      "explain": "「たけ」は 漢字で「竹」と かきます。",
       "wrong": [
        {
-        "text": "生父",
+        "text": "千",
         "tag": "similar_kanji"
        },
        {
-        "text": "正府",
-        "tag": "similar_kanji"
+        "text": "木",
+        "tag": "other"
        },
        {
-        "text": "青ふ",
-        "tag": "similar_sound"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "wrong-dup",
-     "item": {
-      "type": "kaki",
-      "kanji": "徒",
-      "target": "生徒",
-      "reading": "せいと",
-      "sentence": "学校の生徒が集まる。",
-      "explain": "学校で学ぶ人のことを「生徒」といいます。",
-      "wrong": [
-       {
-        "text": "生と",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "生徒",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "正徒",
-        "tag": "similar_kanji"
+        "text": "糸",
+        "tag": "other"
        }
       ]
      }
@@ -131,54 +46,109 @@
      "reason": "explain-kanji-out-of-grade",
      "item": {
       "type": "kaki",
-      "kanji": "必",
-      "target": "必ず",
-      "reading": "かならず",
-      "sentence": "時間は必ずまもる。",
-      "explain": "絶対にするという意味で「必ず」と書きます。",
+      "kanji": "耳",
+      "target": "耳",
+      "reading": "みみ",
+      "sentence": "大きな 耳が みえる。",
+      "explain": "「みみ」は 漢字で「耳」と かきます。",
       "wrong": [
        {
-        "text": "必らず",
+        "text": "目",
         "tag": "similar_kanji"
        },
        {
-        "text": "金らず",
+        "text": "日",
         "tag": "similar_kanji"
        },
        {
-        "text": "分らず",
-        "tag": "similar_kanji"
+        "text": "口",
+        "tag": "other"
        }
       ]
      }
     },
     {
-     "reason": "sentence-kanji-out-of-grade",
+     "reason": "explain-kanji-out-of-grade",
      "item": {
-      "type": "yomi",
-      "kanji": "府",
-      "target": "政府",
-      "reading": "せいふ",
-      "sentence": "新しい政府がはじまる。",
-      "explain": "「政府」は「せいふ」と読みます。",
+      "type": "kaki",
+      "kanji": "草",
+      "target": "草",
+      "reading": "くさ",
+      "sentence": "あおい 草を とる。",
+      "explain": "「くさ」は 漢字で「草」と かきます。",
       "wrong": [
        {
-        "text": "せいぶ",
-        "tag": "dakuten"
+        "text": "早",
+        "tag": "similar_kanji"
        },
        {
-        "text": "しょうふ",
-        "tag": "similar_word"
+        "text": "花",
+        "tag": "other"
        },
        {
-        "text": "せいほう",
-        "tag": "long_vowel"
+        "text": "虫",
+        "tag": "other"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "explain-kanji-out-of-grade",
+     "item": {
+      "type": "kaki",
+      "kanji": "見",
+      "target": "見る",
+      "reading": "みる",
+      "sentence": "青い 空を 見る。",
+      "explain": "「みる」は 漢字で「見る」と かきます。",
+      "wrong": [
+       {
+        "text": "貝る",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "目る",
+        "tag": "similar_kanji"
+       },
+       {
+        "text": "立る",
+        "tag": "other"
        }
       ]
      }
     }
    ],
-   "missing": 2
+   "missing": 0
+  },
+  "2": {
+   "asked": 8,
+   "returned": 8,
+   "rejected": {},
+   "unverified": 0,
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
+   "missing": 0
+  },
+  "3": {
+   "asked": 8,
+   "returned": 9,
+   "rejected": {},
+   "unverified": 1,
+   "accepted": 8,
+   "rounds": 2,
+   "samples": [],
+   "missing": 0
+  },
+  "4": {
+   "asked": 8,
+   "returned": 8,
+   "rejected": {},
+   "unverified": 0,
+   "accepted": 8,
+   "rounds": 1,
+   "samples": [],
+   "missing": 0
   }
  }
 }
