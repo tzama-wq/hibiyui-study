@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "part": 0,
  "models": [
   "gemini-3.8-flash",
@@ -9,115 +9,12 @@
  "grades": {
   "1": {
    "asked": 8,
-   "returned": 12,
-   "rejected": {
-    "explain-kanji-out-of-grade": 4
-   },
+   "returned": 8,
+   "rejected": {},
    "unverified": 0,
    "accepted": 8,
-   "rounds": 2,
-   "samples": [
-    {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "竹",
-      "target": "竹",
-      "reading": "たけ",
-      "sentence": "山で 竹を みつける。",
-      "explain": "「たけ」は 漢字で「竹」と かきます。",
-      "wrong": [
-       {
-        "text": "千",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "木",
-        "tag": "other"
-       },
-       {
-        "text": "糸",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "耳",
-      "target": "耳",
-      "reading": "みみ",
-      "sentence": "大きな 耳が みえる。",
-      "explain": "「みみ」は 漢字で「耳」と かきます。",
-      "wrong": [
-       {
-        "text": "目",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "日",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "口",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "草",
-      "target": "草",
-      "reading": "くさ",
-      "sentence": "あおい 草を とる。",
-      "explain": "「くさ」は 漢字で「草」と かきます。",
-      "wrong": [
-       {
-        "text": "早",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "花",
-        "tag": "other"
-       },
-       {
-        "text": "虫",
-        "tag": "other"
-       }
-      ]
-     }
-    },
-    {
-     "reason": "explain-kanji-out-of-grade",
-     "item": {
-      "type": "kaki",
-      "kanji": "見",
-      "target": "見る",
-      "reading": "みる",
-      "sentence": "青い 空を 見る。",
-      "explain": "「みる」は 漢字で「見る」と かきます。",
-      "wrong": [
-       {
-        "text": "貝る",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "目る",
-        "tag": "similar_kanji"
-       },
-       {
-        "text": "立る",
-        "tag": "other"
-       }
-      ]
-     }
-    }
-   ],
+   "rounds": 1,
+   "samples": [],
    "missing": 0
   },
   "2": {
@@ -142,12 +39,65 @@
   },
   "4": {
    "asked": 8,
-   "returned": 8,
-   "rejected": {},
+   "returned": 10,
+   "rejected": {
+    "wrong-shape": 2
+   },
    "unverified": 0,
    "accepted": 8,
-   "rounds": 1,
-   "samples": [],
+   "rounds": 2,
+   "samples": [
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "泣",
+      "target": "泣く",
+      "reading": "なく",
+      "sentence": "赤ちゃんが 声を あげて 泣く。",
+      "explain": "「泣く」は「なく」と よみます。",
+      "wrong": [
+       {
+        "text": "なぐ",
+        "tag": "dakuten"
+       },
+       {
+        "text": "にく",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "ふく",
+        "tag": "similar_word"
+       }
+      ]
+     }
+    },
+    {
+     "reason": "wrong-shape",
+     "item": {
+      "type": "yomi",
+      "kanji": "満",
+      "target": "満員",
+      "reading": "まんいん",
+      "sentence": "電車が 満員で すわれない。",
+      "explain": "「満員」は「まんいん」と よみます。",
+      "wrong": [
+       {
+        "text": "まにいん",
+        "tag": "small_kana"
+       },
+       {
+        "text": "まんえん",
+        "tag": "similar_sound"
+       },
+       {
+        "text": "みちいん",
+        "tag": "onkun_mix"
+       }
+      ]
+     }
+    }
+   ],
    "missing": 0
   }
  }
